@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pronóstico del tiempo</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- <script src="main.js" defer></script> Recordando 
+  En vez de al final
+  O
+  <script src="main.js"</script>
+  y en el fichero main.js 
+  document.addEventListener("DOMContentLoaded", () => {contenido]
+  -->
+</head>
+<body>
+  <main class="contenedor">
+    <h1>El tiempo</h1>
+
+    <!-- Buscador -->
+    <form id="formulario">
+      <input id="ciudad" type="text" placeholder="Escribe una ciudad (ej. Madrid, Tokio...)" autofocus required>
+      <button type="submit">Buscar</button>
+    </form>
+
+    <!-- Mensajes de estado o error -->
+    <p id="mensaje" class="oculto"></p>
+
+    <!-- Aquí se pinta el tiempo actual -->
+    <section id="actual" class="oculto"></section>
+
+    <!-- Aquí se pintan los 4 días -->
+    <h2 id="titulo-pronostico" class="oculto">Próximos 4 días</h2>
+    <section id="dias"></section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

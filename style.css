@@ -1,0 +1,178 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+  padding: 30px 20px;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 2.2rem;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+/* Buscador */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1d4ed8;
+  background: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+  background: #f1f5f9;
+  transform: translateY(-1px);
+}
+
+/* Mensajes */
+#mensaje {
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.85);
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.oculto {
+  display: none !important;
+}
+
+/* Clima Actual */
+#actual {
+  margin: 20px 0 30px;
+  padding: 24px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.actual-principal {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.actual-principal img {
+  width: 90px;
+  height: 90px;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+
+.temperatura-grande {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.descripcion-clima {
+  text-transform: capitalize;
+  opacity: 0.9;
+  margin-top: 6px;
+  font-size: 1.05rem;
+}
+
+.actual-detalles {
+  display: flex;
+  gap: 20px;
+  background: rgba(0, 0, 0, 0.12);
+  padding: 14px 20px;
+  border-radius: 12px;
+}
+
+.detalle-item span {
+  display: block;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.detalle-item strong {
+  font-size: 1.15rem;
+}
+
+/* 4 tarjetas en fila; en móvil se colocan solas */
+#dias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+}
+
+.dia {
+  padding: 18px 15px;
+  text-align: center;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: transform 0.2s ease;
+}
+
+.dia:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.dia-nombre {
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.dia img {
+  width: 65px;
+  height: 65px;
+}
+
+.dia-temp {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 4px;
+}
